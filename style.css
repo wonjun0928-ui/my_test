@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', 'Noto Sans KR', sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: linear-gradient(270deg, #ff3cac, #784ba0, #2b86c5);
+  background-size: 600% 600%;
+  animation: gradientBG 12s ease infinite;
+  overflow: hidden;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  padding: 60px 50px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.25),
+              0 0 60px rgba(255, 0, 150, 0.2);
+  max-width: 700px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 3em;
+  letter-spacing: -1px;
+  background: linear-gradient(90deg, #ff9a8b, #fad0c4, #fbc2eb, #a6c1ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: glowText 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowText {
+  from { text-shadow: 0 0 8px #fff, 0 0 16px #ff3cac, 0 0 32px #784ba0; }
+  to   { text-shadow: 0 0 20px #fff, 0 0 40px #ff3cac, 0 0 60px #784ba0; }
+}
+
+p {
+  font-size: 1.2em;
+  margin: 20px 0 40px;
+  opacity: 0.9;
+}
+
+.message {
+  font-size: 1.4em;
+  min-height: 60px;
+  transition: all 0.5s ease;
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.5);
+}
+
+.message.glitch {
+  animation: glitch 0.5s linear 2;
+}
+
+@keyframes glitch {
+  0%   { transform: skew(0deg); }
+  20%  { transform: skew(10deg); color: #ff3cac; }
+  40%  { transform: skew(-10deg); color: #00e1ff; }
+  60%  { transform: skew(10deg); color: #fff; }
+  100% { transform: skew(0deg); color: #fff; }
+}
+
+.btn {
+  background: linear-gradient(90deg, #ff3cac, #784ba0, #2b86c5);
+  background-size: 300% 300%;
+  animation: btnGradient 6s ease infinite;
+  border: none;
+  border-radius: 40px;
+  padding: 16px 40px;
+  font-size: 1.1em;
+  font-weight: 700;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2),
+              0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  margin: 0 10px;
+}
+
+@keyframes btnGradient {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.5),
+              0 0 50px rgba(255, 0, 150, 0.3);
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.9em;
+  opacity: 0.7;
+}
